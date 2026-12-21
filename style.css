@@ -1,4 +1,4 @@
-﻿/* ΓöÇΓöÇΓöÇ RESET & BASE ΓöÇΓöÇΓöÇ */
+/* ─── RESET & BASE ─── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
@@ -35,7 +35,7 @@ body {
 
 a { text-decoration: none; color: inherit; }
 
-/* ΓöÇΓöÇΓöÇ BUTTONS ΓöÇΓöÇΓöÇ */
+/* ─── BUTTONS ─── */
 .btn-primary {
   display: inline-flex;
   align-items: center;
@@ -95,7 +95,7 @@ a { text-decoration: none; color: inherit; }
 }
 .btn-nav:hover { background: var(--teal-dk); }
 
-/* ΓöÇΓöÇΓöÇ NAV ΓöÇΓöÇΓöÇ */
+/* ─── NAV ─── */
 #nav {
   position: fixed;
   top: 0;
@@ -167,7 +167,7 @@ a { text-decoration: none; color: inherit; }
 }
 .mobile-menu.open { display: flex; }
 
-/* ΓöÇΓöÇΓöÇ HERO ΓöÇΓöÇΓöÇ */
+/* ─── HERO ─── */
 #hero {
   position: relative;
   min-height: 100vh;
@@ -258,7 +258,7 @@ a { text-decoration: none; color: inherit; }
   50% { opacity: 0.3; }
 }
 
-/* ΓöÇΓöÇΓöÇ IMPACT ΓöÇΓöÇΓöÇ */
+/* ─── IMPACT ─── */
 #impact {
   background: var(--navy);
   padding: 80px 0;
@@ -288,7 +288,7 @@ a { text-decoration: none; color: inherit; }
   margin: 0 auto;
 }
 
-/* ΓöÇΓöÇΓöÇ SECTION SHARED ΓöÇΓöÇΓöÇ */
+/* ─── SECTION SHARED ─── */
 .section-label {
   font-size: 12px;
   font-weight: 700;
@@ -319,7 +319,7 @@ h2 {
   margin-bottom: 60px;
 }
 
-/* ΓöÇΓöÇΓöÇ OFFERING GRID ΓöÇΓöÇΓöÇ */
+/* ─── OFFERING GRID ─── */
 .offering-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -347,7 +347,7 @@ h2 {
   line-height: 1.7;
 }
 
-/* ΓöÇΓöÇΓöÇ TECH ΓöÇΓöÇΓöÇ */
+/* ─── TECH ─── */
 .tech-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -415,7 +415,7 @@ h2 {
   line-height: 1.5;
 }
 
-/* ΓöÇΓöÇΓöÇ PRODUCTS ΓöÇΓöÇΓöÇ */
+/* ─── PRODUCTS ─── */
 .product-grid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -494,7 +494,7 @@ h2 {
   letter-spacing: 0.04em;
 }
 
-/* ΓöÇΓöÇΓöÇ PRODUCT ENHANCEMENTS ΓöÇΓöÇΓöÇ */
+/* ─── PRODUCT ENHANCEMENTS ─── */
 .products-intro {
   font-size: 18px;
   color: rgba(255,255,255,0.65);
@@ -571,7 +571,7 @@ h2 {
   color: #001a0d !important;
 }
 
-/* ΓöÇΓöÇΓöÇ SAMPLES SECTION ΓöÇΓöÇΓöÇ */
+/* ─── SAMPLES SECTION ─── */
 #samples {
   background: var(--navy);
   padding: 120px 0;
@@ -736,7 +736,7 @@ h2 {
   margin-bottom: 20px;
 }
 
-/* ΓöÇΓöÇΓöÇ TESTIMONIALS ΓöÇΓöÇΓöÇ */
+/* ─── TESTIMONIALS ─── */
 .testimonial-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -767,7 +767,7 @@ h2 {
   color: var(--teal);
 }
 
-/* ΓöÇΓöÇΓöÇ PIPELINE ΓöÇΓöÇΓöÇ */
+/* ─── PIPELINE ─── */
 .pipeline-intro {
   font-size: 18px;
   color: rgba(255,255,255,0.65);
@@ -812,7 +812,7 @@ h2 {
   max-width: 640px;
 }
 
-/* ΓöÇΓöÇΓöÇ ABOUT ΓöÇΓöÇΓöÇ */
+/* ─── ABOUT ─── */
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -863,7 +863,7 @@ h2 {
   border-radius: 100px;
 }
 
-/* ΓöÇΓöÇΓöÇ CONTACT ΓöÇΓöÇΓöÇ */
+/* ─── CONTACT ─── */
 .contact-inner {
   max-width: 680px;
   margin: 0 auto;
@@ -914,7 +914,7 @@ h2 {
 }
 .contact-direct a { color: var(--teal); text-decoration: underline; }
 
-/* ΓöÇΓöÇΓöÇ FOOTER ΓöÇΓöÇΓöÇ */
+/* ─── FOOTER ─── */
 footer {
   background: var(--navy);
   border-top: 1px solid rgba(0,196,212,0.15);
@@ -972,7 +972,7 @@ footer {
   color: rgba(255,255,255,0.35);
 }
 
-/* ΓöÇΓöÇΓöÇ RESPONSIVE ΓöÇΓöÇΓöÇ */
+/* ─── RESPONSIVE ─── */
 @media (max-width: 1024px) {
   .product-grid { grid-template-columns: 1fr 1fr; }
   .product-grid .product-card.featured { grid-column: span 2; grid-template-columns: 1fr; }
