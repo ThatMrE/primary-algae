@@ -1,4 +1,4 @@
-﻿// ΓöÇΓöÇΓöÇ ALGAE CANVAS ANIMATION ΓöÇΓöÇΓöÇ
+// ─── ALGAE CANVAS ANIMATION ───
 const canvas = document.getElementById('algae-canvas');
 const ctx = canvas.getContext('2d');
 
@@ -79,7 +79,7 @@ window.addEventListener('resize', () => { resize(); });
 init();
 animate();
 
-// ΓöÇΓöÇΓöÇ NAV SCROLL EFFECT ΓöÇΓöÇΓöÇ
+// ─── NAV SCROLL EFFECT ───
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {
   if (window.scrollY > 60) {
@@ -89,7 +89,7 @@ window.addEventListener('scroll', () => {
   }
 });
 
-// ΓöÇΓöÇΓöÇ HAMBURGER ΓöÇΓöÇΓöÇ
+// ─── HAMBURGER ───
 const hamburger = document.getElementById('hamburger');
 const mobileMenu = document.getElementById('mobile-menu');
 hamburger.addEventListener('click', () => {
@@ -99,7 +99,7 @@ mobileMenu.querySelectorAll('a').forEach(a => {
   a.addEventListener('click', () => mobileMenu.classList.remove('open'));
 });
 
-// ΓöÇΓöÇΓöÇ SMOOTH SCROLL OFFSET FOR FIXED NAV ΓöÇΓöÇΓöÇ
+// ─── SMOOTH SCROLL OFFSET FOR FIXED NAV ───
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
     const target = document.querySelector(a.getAttribute('href'));
@@ -111,7 +111,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 });
 
-// ΓöÇΓöÇΓöÇ INTERSECTION OBSERVER: FADE IN ΓöÇΓöÇΓöÇ
+// ─── INTERSECTION OBSERVER: FADE IN ───
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(e => {
     if (e.isIntersecting) {
@@ -134,11 +134,11 @@ document.addEventListener('DOMContentLoaded', () => {
   document.head.appendChild(style);
 });
 
-// ΓöÇΓöÇΓöÇ SAMPLE ORDER SYSTEM ΓöÇΓöÇΓöÇ
+// ─── SAMPLE ORDER SYSTEM ───
 const PRICES = {
-  'Primary BlueΓäó': 75,
+  'Primary Blue™': 75,
   'Primary Green': 75,
-  'Primary YellowΓäó': 75,
+  'Primary Yellow™': 75,
   'Primary Orange': 75,
   'Primary Red': 0,     // POA
   'Full Palette Bundle': 250
@@ -187,7 +187,7 @@ function updateSampleUI() {
   });
   document.querySelectorAll('.sample-card').forEach(card => {
     const productName = Object.keys(PRICES).find(k =>
-      card.querySelector('h4')?.textContent.includes(k.replace('Γäó',''))
+      card.querySelector('h4')?.textContent.includes(k.replace('™',''))
     );
     if (productName && selectedSamples.has(productName)) {
       card.querySelector('.btn-sample')?.classList.add('selected');
@@ -214,7 +214,7 @@ function updateSampleUI() {
   const total = [...selectedSamples].reduce((sum, name) => sum + (PRICES[name] || 0), 0);
   const count = selectedSamples.size;
   document.getElementById('order-total').textContent = 
-    total > 0 ? `Total: $${total} ┬╖ ${count} sample${count > 1 ? 's' : ''}` : '';
+    total > 0 ? `Total: $${total} · ${count} sample${count > 1 ? 's' : ''}` : '';
   
   document.getElementById('selected-products-input').value = [...selectedSamples].join(', ');
 }
