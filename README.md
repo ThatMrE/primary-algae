@@ -18,7 +18,7 @@ Open [http://localhost:8080](http://localhost:8080). Form submissions only work 
 
 Connect this repository to [Netlify](https://www.netlify.com/). `netlify.toml` publishes the repository root and there is no build command.
 
-The canonical and social preview URLs in `index.html` point at [https://primary-algae.netlify.app/](https://primary-algae.netlify.app/). If you attach a custom domain, update the canonical link, `og:url`, `og:image`, and `twitter:image` to that domain.
+The canonical and social preview URLs in `index.html` point at [https://primary-algae-site.netlify.app/](https://primary-algae-site.netlify.app/). If you attach a custom domain, update the canonical link, `og:url`, `og:image`, and `twitter:image` to that domain.
 
 ## License
 
