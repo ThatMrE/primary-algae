@@ -907,12 +907,6 @@ h2 {
 .contact-form select option { background: var(--navy); color: var(--white); }
 .contact-form textarea { resize: vertical; }
 .contact-form .btn-primary { align-self: flex-start; margin-top: 8px; }
-.contact-direct {
-  margin-top: 28px;
-  font-size: 15px;
-  color: rgba(255,255,255,0.5);
-}
-.contact-direct a { color: var(--teal); text-decoration: underline; }
 
 /* ─── FOOTER ─── */
 footer {
